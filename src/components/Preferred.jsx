@@ -31,7 +31,7 @@ const Preferred = () => {
     return (
         <>
 
-            <h2>Preferit</h2>
+            <h2>Preferiti</h2>
             <p className="text-secondary"> {liked.length} brani · {formatDuration(totalDuration)} </p>
             <Button variant="outline-light" className="mb-4" onClick={() => dispatch(clearLiked())}>Svuota</Button>
             <Row>

@@ -3,6 +3,7 @@ import { Routes, Route} from 'react-router'
 import Home from "./components/Home"
 import Search from "./components/Search"
 import Preferred from "./components/Preferred"
+import NotFound from "./components/NotFound"
 
 
 function App() {
@@ -15,7 +16,7 @@ function App() {
           <Route index element={<Home />} />
           <Route path="search" element={<Search />} />
           <Route path="preferred" element={<Preferred />} />
-          <Route path="*" element={<h2>Pagina non trovata</h2>} />
+          <Route path="*" element={<NotFound />} />
         </Route>
       </Routes>
   

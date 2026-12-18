@@ -8,10 +8,10 @@ const Layout = () => {
     return (
         <Container fluid className="p-0">
             <Row className="g-0">
-                <Col xs={3} className="position-sticky top-0 vh-100">
+                <Col xs={2} className="position-sticky top-0 vh-100">
                     <Aside />
                 </Col>
-                <Col xs={9} className="p-4">
+                <Col xs={10} className="p-4">
                     <Outlet />
                 </Col>
             </Row>
