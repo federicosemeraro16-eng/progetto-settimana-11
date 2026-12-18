@@ -25,7 +25,7 @@ const handleSubmit = (e) =>{
         <Container as="aside" fluid className="bg-black text-white vh-100 p-3">
   <Navbar data-bs-theme="dark" className="flex-column align-items-start p-0">
     <Navbar.Brand as={NavLink} to="/" className="mb-4">
-      <img src="/logo.webp" alt="Logo-Spotify" width="50" />
+      <img src="/logo.png" alt="Logo-Spotify" width="200" />
     </Navbar.Brand>
 
     <Nav className="flex-column w-100 mb-4">

@@ -8,11 +8,11 @@ const SongCard = ({ song }) => {
   const isLiked = useSelector((state) => state.liked.some((item) => item.id === song.id))
 
   return (
-    <div className="mb-4">
+    <div className="song-card mb-4">
       <img src={song.album.cover_medium} alt={song.title} className="img-fluid rounded" />
       <p className="mb-0 mt-2 fw-bold text-truncate">{song.title}</p>
       <div className="d-flex justify-content-between align-items-center">
-        <Link to={`/artista/${song.artist.name}`} className="text-secondary text-decoration-none">
+        <Link to={`/artista/${song.artist.name}`} className="text-secondary text-decoration-none fs-6">
           {song.artist.name}
         </Link>
         <button
