@@ -10,10 +10,11 @@ export const fetchSearch = createAsyncThunk('search/fetch', async (query, { sign
 
 const searchSlice = createSlice({
     name: 'search',
-    initialState: { results: [], isLoading: false, errore: null },
+    initialState: { results: [], isLoading: false, errore: null , lastQuery :'' },
     reducers: {},
     extraReducers: (builder) => builder
-        .addCase(fetchSearch.pending, (state) => {
+        .addCase(fetchSearch.pending, (state,action) => {
+            state.lastQuery = action.meta.arg
             state.isLoading = true
             state.errore = null
         })

@@ -1,4 +1,6 @@
-html, body, #root {
+html,
+body,
+#root {
   margin: 0;
   padding: 0;
   width: 100%;
@@ -12,11 +14,25 @@ html, body, #root {
   padding: 12px 12px 20px;
   border-radius: 8px;
   height: 100%;
-  transition: background-color 0.2s,transform 0.2s;
+  transition: background-color 0.2s, transform 0.2s;
 }
 
 .song-card:hover {
   background-color: #1f1f1f;
   transform: scale(1.05);
   box-shadow: 5px 5px 31px 5px rgba(33, 54, 46, 0.5);
+}
+
+.underPx {
+  display: none;
+}
+
+/* sotto i 936px: si invertono */
+@media (max-width: 935.98px) {
+  .underPx {
+    display: block;
+  }
+  .overPx {
+    display: none !important;
+  }
 }

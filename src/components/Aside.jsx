@@ -23,7 +23,9 @@ const Aside = () => {
                 <Nav className="flex-column w-100 mb-4">
                     <Nav.Link as={NavLink} to="/" className="fw-bold">Home</Nav.Link>
                     <Nav.Link as={NavLink} to="/preferred" className="fw-bold">Preferiti {likedCount > 0 && <Badge bg="success" className="ms-2" pill>{likedCount}</Badge>} </Nav.Link>
+                    
                 </Nav>
+                
 
                 <SearchForm />
 
