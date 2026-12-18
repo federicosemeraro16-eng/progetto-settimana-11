@@ -1,9 +1,13 @@
 import { configureStore } from "@reduxjs/toolkit";
-import preferredReducer from './preferredSlice'
+
+import searchReducer from './searchSlice'
 
 
 
 
 export const store = configureStore({
-    reducer : {preferred : preferredReducer}
+    reducer: {
+        search: searchReducer
+    }
+
 })

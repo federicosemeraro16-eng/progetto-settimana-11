@@ -1,0 +1,1 @@
+export const baseUrl = "https://striveschool-api.herokuapp.com/api/deezer/"
