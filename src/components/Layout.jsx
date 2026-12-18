@@ -1,0 +1,28 @@
+import { Outlet } from "react-router"
+import Aside from "./Aside"
+import { Row, Col, Container } from 'react-bootstrap'
+
+
+
+const Layout = () => {
+    return (
+        <Container fluid className="p-0">
+            <Row className="g-0">
+                <Col xs={3}>
+                    <Aside />
+                </Col>
+                <Col xs={9} className="p-4">
+                    <Outlet />
+                </Col>
+            </Row>
+        </Container>
+
+    )
+
+
+
+}
+
+
+
+export default Layout
