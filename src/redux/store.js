@@ -4,6 +4,7 @@ import searchReducer from './searchSlice'
 import likedReducer from './likedSlice'
 import homeReducer from './homeSlice'
 import { loadState, saveState } from "./localStorage";
+import playerReducer from './playerSlice'
 
 
 const preloaded = loadState()
@@ -14,6 +15,7 @@ export const store = configureStore({
         search: searchReducer, 
         liked: likedReducer,
         home: homeReducer,
+        player : playerReducer
     },
     preloadedState: preloaded ? { liked: preloaded.liked } : undefined,
 

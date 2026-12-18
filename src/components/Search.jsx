@@ -50,9 +50,9 @@ const Search = () => {
             </ButtonGroup>
 
             <Row>
-                {sortElement(sortBy).map((song) => (
+                {sortElement(sortBy).map((song, index, list) => (
                     <Col key={song.id} xs={6} md={4} lg={3}>
-                        <SongCard song={song} />
+                        <SongCard song={song} queue={list} index={index} />
                     </Col>
                 ))}
             </Row>

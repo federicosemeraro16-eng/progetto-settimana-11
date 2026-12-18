@@ -2,6 +2,7 @@ import { Outlet } from "react-router"
 import Aside from "./Aside"
 import { Row, Col, Container } from 'react-bootstrap'
 import TopBar from "./TopBar"
+import Player from "./player"
 
 
 
@@ -12,6 +13,7 @@ const Layout = () => {
                 <TopBar />
             </div>
             <Row className="g-0">
+                <Player />
                 <Col xs={2} className="overPx position-sticky top-0 vh-100">
                     <Aside />
                 </Col>

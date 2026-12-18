@@ -21,9 +21,9 @@ const Home = () => {
         <section key={section.title} className="mb-5">
           <h3 className="mb-3 text-capitalize">{section.title}</h3>
           <Row>
-            {section.songs.map((song) => (
-              <Col key={song.id} xs={6} md={4} lg={2}>
-                <SongCard song={song} />
+            {section.songs.map((song, index,list) => (
+              <Col key={song.id} xs={6} md={4} lg={3}>
+                <SongCard song={song} queue={list} index={index} />
               </Col>
             ))}
           </Row>

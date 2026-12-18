@@ -2,16 +2,17 @@ import { Link } from "react-router"
 import { useDispatch, useSelector } from "react-redux"
 import { FaHeart, FaRegHeart } from "react-icons/fa"
 import { toggleLike } from "../redux/likedSlice"
+import { playQueue } from '../redux/playerSlice'
 
-const SongCard = ({ song }) => {
+const SongCard = ({ song, queue, index }) => {
   const dispatch = useDispatch()
   const isLiked = useSelector((state) => state.liked.some((item) => item.id === song.id))
 
   return (
     <div className="song-card mb-4">
-      <img src={song.album.cover_medium} alt={song.title} className="img-fluid rounded" />
+      <img src={song.album.cover_medium} alt={song.title} className="song-cover w-100 rounded" onClick={() => dispatch(playQueue({ queue, index }))} />
       <p className="mb-0 mt-2 fw-bold text-truncate">{song.title}</p>
-      <div className="d-flex justify-content-between align-items-center">
+      <div className="d-flex gap-3 align-items-center">
         <Link to={`/artista/${song.artist.name}`} className="text-secondary text-decoration-none fs-6">
           {song.artist.name}
         </Link>

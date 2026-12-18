@@ -27,6 +27,53 @@ body,
   display: none;
 }
 
+.song-cover {
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  cursor: pointer;
+}
+
+.player-bar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 90px;
+  background-color: #000;
+  z-index: 1000;
+}
+
+.player-info {
+  width: 180px;
+}
+
+body {
+  padding-bottom: 90px;
+}
+
+.rhap_container {
+  background-color: #000;
+  box-shadow: none;
+}
+
+.rhap_time,
+.rhap_main-controls-button,
+.rhap_volume-button,
+.rhap_repeat-button {
+  color: #fff;
+}
+
+.rhap_progress-filled,
+.rhap_progress-indicator,
+.rhap_volume-bar-area .rhap_volume-indicator {
+  background-color: #1db954;
+}
+
+.rhap_progress-bar,
+.rhap_volume-bar {
+  background-color: #4d4d4d;
+}
+
 /* sotto i 936px: si invertono */
 @media (max-width: 935.98px) {
   .underPx {

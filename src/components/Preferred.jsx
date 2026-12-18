@@ -35,9 +35,9 @@ const Preferred = () => {
             <p className="text-secondary"> {liked.length} brani · {formatDuration(totalDuration)} </p>
             <Button variant="outline-light" className="mb-4" onClick={() => dispatch(clearLiked())}>Svuota</Button>
             <Row>
-                {liked.map((song) => (
+                {liked.map((song,index,list) => (
                     <Col key={song.id} xs={6} md={4} lg={2}>
-                        <SongCard song={song} />
+                        <SongCard song={song} index={index} queue={list} />
                     </Col>
                 ))}
             </Row>

@@ -9,7 +9,7 @@ export const fetchHome = createAsyncThunk('home/fetch', async () => {
       const response = await fetch(`${baseUrl}search?q=${encodeURIComponent(category)}`)
       if (!response.ok) throw new Error(`Errore nel caricamento : ${response.status}`)
       const data = await response.json()
-      return { title: category, songs: data.data.slice(0, 6) }
+      return { title: category, songs: data.data.slice(0, 4) }
     })
   )
   const sections = results
