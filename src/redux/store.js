@@ -5,6 +5,8 @@ import likedReducer from './likedSlice'
 import homeReducer from './homeSlice'
 import { loadState, saveState } from "./localStorage";
 import playerReducer from './playerSlice'
+import recentReducer from './recentSlice'
+import { deezerApi } from "./deezerApi";
 
 
 const preloaded = loadState()
@@ -15,9 +17,12 @@ export const store = configureStore({
         search: searchReducer, 
         liked: likedReducer,
         home: homeReducer,
-        player : playerReducer
+        player : playerReducer,
+        recent: recentReducer,
+        [deezerApi.reducerPath] : deezerApi.reducer,
     },
-    preloadedState: preloaded ? { liked: preloaded.liked } : undefined,
+    middleware: (getDefaultMiddleware) => getDefaultMiddleware().concat(deezerApi.middleware),
+    preloadedState: preloaded ? { liked: preloaded.liked, recent: preloaded.recent } : undefined,
 
 })
 

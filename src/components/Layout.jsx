@@ -3,12 +3,15 @@ import Aside from "./Aside"
 import { Row, Col, Container } from 'react-bootstrap'
 import TopBar from "./TopBar"
 import Player from "./player"
+import { useSelector } from "react-redux"
 
 
 
 const Layout = () => {
+    const hasPlayer = useSelector((state) => state.player.currentIndex >= 0)
+
     return (
-        <Container fluid className="p-0">
+        <Container fluid className={`p-0 ${hasPlayer ? "with-player" : ""}`}>
             <div className="underPx">
                 <TopBar />
             </div>

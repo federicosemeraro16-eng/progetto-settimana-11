@@ -16,6 +16,7 @@ export const loadState = () => {
 export const saveState = (state) => {
     try {
         localStorage.setItem('liked', JSON.stringify(state.liked))
+        localStorage.setItem('recent', JSON.stringify(state.recent))
     } catch (error) {
         console.error(error)
     }
