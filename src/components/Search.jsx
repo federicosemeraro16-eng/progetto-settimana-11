@@ -2,8 +2,8 @@ import { useEffect } from "react"
 import { useDispatch, useSelector } from "react-redux"
 import { useSearchParams } from "react-router"
 import { fetchSearch } from "../redux/searchSlice"
-import { Row,Col,Spinner,Alert} from 'react-bootstrap'
-
+import { Row, Col, Spinner, Alert } from 'react-bootstrap'
+import SongCard from "./SongCard"
 
 const Search = () => {
 
@@ -31,10 +31,8 @@ const Search = () => {
 
             <Row>
                 {results.map((song) => (
-                    <Col key={song.id} xs={6} md={4} lg={3} className="mb-4">
-                        <img src={song.album.cover_medium} alt={song.title} className="img-fluid" />
-                        <p className="mb-0 fw-bold">{song.title}</p>
-                        <p className="text-secondary">{song.artist.name}</p>
+                    <Col key={song.id} xs={6} md={4} lg={3}>
+                        <SongCard song={song} />
                     </Col>
                 ))}
             </Row>
