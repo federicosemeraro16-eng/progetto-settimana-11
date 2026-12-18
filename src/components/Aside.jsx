@@ -1,25 +1,16 @@
-import { useState } from "react"
-import { Container, Nav, Navbar, Form, Badge } from "react-bootstrap"
-import { NavLink, useNavigate } from "react-router"
+import { Container, Nav, Navbar, Badge } from "react-bootstrap"
+import { NavLink } from "react-router"
 import { useSelector } from "react-redux"
+import SearchForm from "./SearchForm"
 
 
 
 const Aside = () => {
 
-    const [query, setQuery] = useState('')
-    const navigate = useNavigate()
+ 
     const likedCount = useSelector((state) => state.liked.length)
 
-    const handleChange = (e) => {
-        setQuery(e.target.value)
-    }
 
-    const handleSubmit = (e) => {
-        e.preventDefault()
-        if (!query.trim()) return
-        navigate(`/search?q=${encodeURIComponent(query.trim())}`)
-    }
 
 
     return (
@@ -34,15 +25,9 @@ const Aside = () => {
                     <Nav.Link as={NavLink} to="/preferred" className="fw-bold">Preferiti {likedCount > 0 && <Badge bg="success" className="ms-2" pill>{likedCount}</Badge>} </Nav.Link>
                 </Nav>
 
-                <Form onSubmit={handleSubmit} className="w-100">
-                    <Form.Control
-                        type="text"
-                        placeholder="Inizia la tua ricerca"
-                        value={query}
-                        onChange={handleChange}
-                        className="bg-dark text-white border-0 rounded-pill"
-                    />
-                </Form>
+                <SearchForm />
+
+
             </Navbar>
         </Container>
 
