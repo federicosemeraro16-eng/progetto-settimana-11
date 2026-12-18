@@ -139,7 +139,5 @@ npm run test    # lancia i test
  
 ## Limiti e miglioramenti
  
-- Negli ascoltati di recente entra solo il brano **cliccato**: quelli avviati con Successivo, Precedente o il passaggio automatico non vengono aggiunti.
-- La pagina Artista cerca per **nome**: con artisti omonimi o nomi molto generici i risultati possono essere imprecisi. Con l'endpoint `artist/<id>` sarebbe più preciso.
 - Deezer fornisce solo **anteprime di 30 secondi**.
 - Extra non realizzati: riproduzione casuale, pagina Album, tema chiaro/scuro.
